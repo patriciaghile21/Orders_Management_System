@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="495.0" prefWidth="779.0" style="-fx-background-color: #FFC0CB;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.tema3.presentation.ProductController">
+   <children>
+      <Button fx:id="addProductButton" layoutX="50.0" layoutY="47.0" mnemonicParsing="false" onAction="#onAddProductButton" style="-fx-background-color: #ffffff; -fx-border-color: #000000;" text="Add New Product">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button fx:id="viewProductsButton" layoutX="52.0" layoutY="124.0" mnemonicParsing="false" onAction="#onViewProductsButton" style="-fx-background-color: #ffffff; -fx-border-color: #000000;" text="View All Products">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <TableView fx:id="productsTable" layoutX="285.0" layoutY="47.0" prefHeight="422.0" prefWidth="472.0" style="-fx-border-color: #000000;">
+        <columns>
+          <TableColumn fx:id="idProductColumn" prefWidth="59.20001220703125" text="Id" />
+          <TableColumn fx:id="nameProductColumn" prefWidth="172.79995727539062" text="Name" />
+            <TableColumn fx:id="priceColumn" prefWidth="112.7999267578125" text="Price" />
+            <TableColumn fx:id="stockProductColumn" prefWidth="122.4000244140625" text="Stock Quantity" />
+        </columns>
+      </TableView>
+      <Button fx:id="editProductButton" layoutX="52.0" layoutY="200.0" mnemonicParsing="false" onAction="#onEditProductButton" style="-fx-background-color: #ffffff; -fx-border-color: #000000;" text="Edit Product">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button fx:id="deleteProductButton" layoutX="52.0" layoutY="268.0" mnemonicParsing="false" onAction="#onDeleteProductButton" style="-fx-background-color: #ffffff; -fx-border-color: #000000;" text="Delete Product">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button fx:id="backProductButton" layoutX="36.0" layoutY="407.0" mnemonicParsing="false" onAction="#onBackProductButton" prefHeight="42.0" prefWidth="78.0" style="-fx-background-color: #ffffff; -fx-border-color: #000000;" text="Back">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
